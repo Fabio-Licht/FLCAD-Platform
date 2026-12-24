@@ -2,7 +2,7 @@
 
 > **Engineering Intelligence Platform**
 
-Versão: 1.0  
+Versão: 1.1 (24/12/2026)  
 Status: Oficial  
 Documento: 00_Vision.md
 
@@ -160,11 +160,9 @@ Cada recurso deve economizar tempo.
 
 ---
 
-## 3. IA é um copiloto.
+## 3. IA é um agente de engenharia supervisionado.
 
-A Inteligência Artificial auxilia.
-
-O profissional continua tomando as decisões.
+A IA poderá planejar e executar operações geométricas permitidas sob controle do profissional; o modo manual continua disponível. Resultados são hipóteses até validação determinística e aprovação humana. A interface poderá mudar sem substituir o núcleo. Ver [ADR-085](adr/ADR-085-agent-ready-reverse-ai.md).
 
 ---
 
@@ -261,6 +259,12 @@ Consideramos uma funcionalidade concluída quando:
 - reduz tempo de trabalho;
 - melhora a experiência do usuário;
 - está documentada.
+
+---
+
+## Visão estratégica revisada — 24/12/2026
+
+O FLCAD será uma plataforma de engenharia preparada para agentes, não somente um CAD tradicional com chatbot. Clientes procuram resultados confiáveis e redução de tempo de reconstrução. Agentes externos e internos poderão utilizar contratos controlados do mesmo núcleo; Precision Oracle e OCCT permanecem independentes de fornecedores de IA. A visão de automação não equivale a capacidade atual provada.
 
 ---
 
