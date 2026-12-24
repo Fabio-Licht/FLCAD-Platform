@@ -2,7 +2,7 @@
 
 # Architecture
 
-Versão: 1.0
+Versão: 1.1 (24/12/2026)
 
 Documento Oficial
 
@@ -171,6 +171,28 @@ Kernel
 
 Persistence
 ```
+
+---
+
+## Arquitetura-alvo Reverse AI preparada para agentes (incremental)
+
+```text
+Interface profissional      Agente interno/externo (adaptadores versionados)
+          \                     /
+     Serviços de aplicação + catálogo de comandos tipados
+                         |
+             Executor local e transacional
+                         |
+   Recognition / Sketch / CAD / Surface / OCCT 8.0.1
+                         |
+          Precision Oracle independente
+                         |
+            Preview / Cancel / aprovação / Apply
+                         |
+             Persistência + replay / Undo/Redo
+```
+
+A interface e o agente não duplicam as regras geométricas. Validadores não dependem das conclusões da IA. O adaptador MCP/API é previsto; contratos e execução local são prioritários, sem exposição externa por padrão. Operações devem declarar versão, unidades, precondições, IDs de entidades, evidências, erros e efeitos; o executor limita escopo, orçamento, permissões e revisão do documento. O documento e os dados industriais ficam locais por padrão; chamadas externas são opcionais e autorizadas. [ADR-085](adr/ADR-085-agent-ready-reverse-ai.md) define gates e transição do G001; não presume implementação.
 
 ---
 

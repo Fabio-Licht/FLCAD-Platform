@@ -8,7 +8,7 @@
 > [PRODUCT_ARCHITECTURE.md](PRODUCT_ARCHITECTURE.md) e o
 > [ADR-084](adr/ADR-084-flcad-platform-product-boundaries.md).
 
-Versão: 1.0
+Versão: 1.1 (24/12/2026)
 
 Documento Oficial
 
@@ -387,6 +387,12 @@ O profissional sempre poderá aceitar ou rejeitar sugestões.
 
 ---
 
+# Automação verificável — revisão de 24/12/2026
+
+A IA não será uma etapa final da reconstrução: o CAD Agent G001 e os contratos de operações evoluem em paralelo ao núcleo, Sketch e reconhecimento. A mesma operação deve servir ao modo manual e ao agente. O agente poderá propor regiões e estratégias, consultar seções e medidas, gerar plano e Preview, avaliar feedback e refiná-lo em sandbox. Apply permanece condicionado à autorização e ao gate de integridade; a validação dimensional é independente, e o profissional decide. Precision Oracle: comparação bidirecional, máximo amostrado ≤0,10 mm, RMS, percentis, topologia e dimensões críticas; metas 0,05/0,02 mm. Erro de interpolação não prova conformidade global. Ver [ADR-085](adr/ADR-085-agent-ready-reverse-ai.md) e [roadmap datado](02_Roadmap.md).
+
+---
+
 # Performance
 
 Objetivos:
@@ -424,7 +430,7 @@ CAM
 
 ↓
 
-IA Completa
+Automação avançada supervisionada (IA desde o início; não etapa final)
 
 ---
 
